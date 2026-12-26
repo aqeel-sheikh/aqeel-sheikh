@@ -1,5 +1,5 @@
 ### About Me:
-Co-founder: [Faymas - The Creator Platform For AI Creators](https://faymas.in) | [Faymas Studio - The AI video editor for creators](https://faymasstudio.com)
+Co-founder: [Faymas - The Creator Platform For AI Creators](https://faymas.in) | [Faymas Studio - The AI Video Editor For Creators](https://faymasstudio.com)
 
 
 ### Socials:
